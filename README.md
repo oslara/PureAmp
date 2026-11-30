@@ -18,6 +18,12 @@ Originally developed to replace HiBy Music with Poweramp, PureAmp was born from 
 - No firmware patches or SELinux policy modifications.
 - No advertisements, subscriptions, or telemetry.
 
+## HiBy R4 firmware 1.90 compatibility
+
+PureAmp v0.1.3 was confirmed working on the HiBy R4 running firmware 1.90 (eng.HiBy.20261111.122516), Android 12/API 31 and Magisk 30.7 (30700). On the tested unit the active slot was A after the official Virtual A/B update merged. The Magisk log confirmed that PureAmp's service started, and the device owner confirmed functional operation.
+
+The 1.90 confirmation covers the tested device and installed module version. Direct boot into Pure Audio Mode and individual playback routes were not reported separately. After a firmware upgrade, verify boot, root and normal audio operation before enabling PureAmp. Test the switch into Pure Audio Mode, Poweramp launch and playback, and the return to Android Mode.
+
 ## Requirements
 
 - HiBy R4.
